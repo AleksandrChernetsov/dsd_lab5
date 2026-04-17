@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dsd_lab5/dsd_lab5.vcxproj" Id="b2bce4e9-e061-4463-8f83-bc036bfa89e6" />
+</Solution>
